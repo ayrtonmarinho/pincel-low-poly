@@ -1,0 +1,37 @@
+name: Release
+# Publica uma versão nova quando a "version" do package.json muda na main.
+# Os apps instalados leem o latest.yml do release e oferecem "Atualizar agora".
+on:
+  push:
+    branches: [main]
+    paths: ['package.json', '.github/workflows/release.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: release
+jobs:
+  windows:
+    runs-on: windows-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - id: v
+        run: |
+          V=$(node -p "require('./package.json').version")
+          echo "v=$V" >> "$GITHUB_OUTPUT"
+          if gh release view "v$V" >/dev/null 2>&1; then echo "novo=nao" >> "$GITHUB_OUTPUT"; else echo "novo=sim" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.v.outputs.novo == 'sim'
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - if: steps.v.outputs.novo == 'sim'
+        run: npm ci && npm run dist
+      - if: steps.v.outputs.novo == 'sim'
+        run: |
+          V="v${{ steps.v.outputs.v }}"
+          gh release create "$V" dist/Pincel-Low-Poly-Setup-*.exe dist/Pincel-Low-Poly-Setup-*.exe.blockmap dist/latest.yml --target "$GITHUB_SHA" --title "Pincel Low Poly $V" --notes-file NOVIDADES.md --latest

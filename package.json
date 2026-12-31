@@ -1,0 +1,62 @@
+{
+  "name": "pincel-low-poly",
+  "productName": "Pincel Low Poly",
+  "version": "1.0.0",
+  "description": "Editor 3D low poly com pincel",
+  "author": "Ayrton",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win nsis --x64 --publish never"
+  },
+  "build": {
+    "appId": "com.woeder.pincellowpoly",
+    "files": [
+      "main.js",
+      "preload.js",
+      "app/**"
+    ],
+    "electronLanguages": [
+      "pt-BR",
+      "en-US"
+    ],
+    "afterPack": "./icone.js",
+    "win": {
+      "target": "nsis",
+      "icon": "icon.ico",
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "artifactName": "Pincel-Low-Poly-Setup-${version}.${ext}",
+      "shortcutName": "Pincel Low Poly",
+      "createDesktopShortcut": true,
+      "deleteAppDataOnUninstall": false
+    },
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "ayrtonmarinho",
+        "repo": "pincel-low-poly",
+        "releaseType": "release"
+      }
+    ],
+    "releaseInfo": {
+      "releaseNotesFile": "NOVIDADES.md"
+    }
+  },
+  "devDependencies": {
+    "@fontsource-variable/lexend": "^6.0.2",
+    "electron": "^45.8.3",
+    "electron-builder": "^26.18.0",
+    "resedit": "^3.1.1"
+  },
+  "dependencies": {
+    "electron-updater": "^6.8.11"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ayrtonmarinho/pincel-low-poly.git"
+  }
+}

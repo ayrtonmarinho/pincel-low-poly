@@ -1,0 +1,3 @@
+- Primeira versão do Pincel Low Poly para Windows
+- Terreno, natureza, ruas, prédios e formas com pincel
+- Cenários salvos também em Documentos, na pasta Pincel Low Poly

@@ -1,13 +1,10 @@
-- Visual novo: low poly com mais polígonos, no chão e nas peças. O estilo antigo continua em Terreno > Detalhe das peças > Simples
-- Tamanho dos polígonos ajustável, com contagem de triângulos na tela e botão Arestas
-- Grade de 1, 2, 4 ou 8 metros, com opção de encaixar as peças (tecla G)
-- Camadas: esconda água, natureza, prédios e outros, ou uma peça só
-- Planícies voadoras: pinte chão no ar, com altitude, espessura e flutuação. Sem chão embaixo, as peças caem
-- Água que corre: nascentes que descem o relevo, enchem buracos e viram cachoeira na borda das planícies
-- Ruas refeitas: fazem a curva direito e acompanham o relevo, sem escavar
-- Aleatoriedade opcional em todos os pincéis
-- Mapas de 112, 224 ou 336 metros, e mapas ligados pelas bordas no botão Mundo
-- Mais de 35 elementos novos: árvores, gramas, rochas, casas e construções
-- Studio: monte seus próprios elementos
-- 12 efeitos especiais, incluídos ou não na exportação
-- Exportar vídeo do cenário girando
+- Corrigido: a água da primeira nascente agora aparece na hora
+- Água nova: Riacho (desenhe o caminho e ela já corre) e Despejar água
+- Cor e opacidade da água, com 17 cores prontas ou qualquer outra
+- 138 elementos de água: peixes que nadam, animais, algas, corais, folhas, galhos, barcos e tesouros
+- Planícies voadoras em várias alturas, até 12 camadas no mesmo ponto, com cachoeira caindo de uma para a outra
+- Ajustar planície: mova, suba, desça, duplique ou apague uma planície inteira com tudo que está nela
+- Exportar para o Tabletop Simulator, direto nos Saved Objects do jogo
+- Corrigido: abrir um cenário pronto não apaga mais os mapas ligados no Mundo
+- Corrigido: mapas grandes não perdem mais o salvamento automático
+- Corrigido: excluir um elemento do Studio que estava selecionado não trava mais o pincel

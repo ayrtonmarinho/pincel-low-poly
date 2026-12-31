@@ -16,6 +16,10 @@ O app procura atualização ao abrir e a cada 4 horas. O botão com a versão, n
 
 O repositório precisa ser público para o app baixar as atualizações sem senha.
 
+## Tabletop Simulator
+
+**Exportar > Tabletop Simulator** divide o cenário em blocos dentro dos limites do jogo e grava o objeto em `Documentos/My Games/Tabletop Simulator/Saves/Saved Objects/Pincel Low Poly`. No jogo: **Objects > Saved Objects**. Para jogar online: **Upload > Cloud Manager**, seta para cima, e salve o jogo depois.
+
 ## Desenvolver
 
 `npm install`, depois `npm start`. `npm run dist` gera o instalador em `dist/`.

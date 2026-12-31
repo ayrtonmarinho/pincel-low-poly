@@ -1,3 +1,13 @@
-- Primeira versão do Pincel Low Poly para Windows
-- Terreno, natureza, ruas, prédios e formas com pincel
-- Cenários salvos também em Documentos, na pasta Pincel Low Poly
+- Visual novo: low poly com mais polígonos, no chão e nas peças. O estilo antigo continua em Terreno > Detalhe das peças > Simples
+- Tamanho dos polígonos ajustável, com contagem de triângulos na tela e botão Arestas
+- Grade de 1, 2, 4 ou 8 metros, com opção de encaixar as peças (tecla G)
+- Camadas: esconda água, natureza, prédios e outros, ou uma peça só
+- Planícies voadoras: pinte chão no ar, com altitude, espessura e flutuação. Sem chão embaixo, as peças caem
+- Água que corre: nascentes que descem o relevo, enchem buracos e viram cachoeira na borda das planícies
+- Ruas refeitas: fazem a curva direito e acompanham o relevo, sem escavar
+- Aleatoriedade opcional em todos os pincéis
+- Mapas de 112, 224 ou 336 metros, e mapas ligados pelas bordas no botão Mundo
+- Mais de 35 elementos novos: árvores, gramas, rochas, casas e construções
+- Studio: monte seus próprios elementos
+- 12 efeitos especiais, incluídos ou não na exportação
+- Exportar vídeo do cenário girando

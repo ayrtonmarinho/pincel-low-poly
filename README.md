@@ -1,6 +1,6 @@
 # Pincel Low Poly
 
-Editor 3D low poly com pincel para Windows: montanhas, alto relevo, rios, florestas, ruas, ladrilhos, prédios e formas simples.
+Editor 3D low poly com pincel para Windows: montanhas, planícies voadoras, água que corre, florestas, ruas, prédios, efeitos e elementos criados por você no Studio.
 
 ## Instalar
 
